@@ -1,0 +1,30 @@
+@media screen and (max-width: 900px) {
+  .navbar-collapse {
+    background-color: var(--second_color);
+    color: var(--default_color);
+    text-align: center;
+    box-shadow: none;
+  }
+
+  .head_section,
+  .feedback_div {
+    width: 100%;
+  }
+
+  .navbar-expand-lg.default .navbar-collapse .nav-link,
+  .navbar-expand-lg .navbar-collapse .nav-link {
+    color: var(--default_color);
+  }
+
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+
+  header h1 {
+    font-size: 30px;
+  }
+
+  .contact .container {
+    width: 100%;
+  }
+}
